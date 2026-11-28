@@ -1,5 +1,4 @@
 #include<iostream>
-#include<algorithm>
 #include<vector>
 using namespace std;
 int main(){
@@ -8,17 +7,18 @@ int main(){
     int n;
     if(!(cin>>n))return 0;
     vector<int>a(n,0);
-    int sum=0,current_Sum=0;
+    int right_sum=0,left_sum=0;
     for(int i=0;i<n;i++){
         cin>>a[i];
-        sum+=a[i];
+        right_sum+=a[i];
     }
     for(int i=0;i<n;i++){
-        if(current_Sum==sum-current_Sum-a[i]){
+        right_sum-=a[i];
+        if(right_sum==left_sum){
             cout<<i;
             return 0;
         }
-        current_Sum+=a[i];
+        left_sum+=a[i];
     }
     cout<<"-1";
     return 0;

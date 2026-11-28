@@ -1,9 +1,9 @@
 # Codeforces Problem Solutions
 
 <!-- BADGES:START -->
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-62-brightgreen?style=flat-square&logo=codeforces)](./README.md)
-[![Topics](https://img.shields.io/badge/Topics-15-blue?style=flat-square)](./README.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-27-orange?style=flat-square)](./README.md)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-67-brightgreen?style=flat-square&logo=codeforces)](./README.md)
+[![Topics](https://img.shields.io/badge/Topics-16-blue?style=flat-square)](./README.md)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-28-orange?style=flat-square)](./README.md)
 <!-- BADGES:END -->
 
 A curated repository of solutions to Codeforces group contests and practice problem sets, organized by algorithmic topic and data structure.
@@ -29,8 +29,9 @@ A curated repository of solutions to Codeforces group contests and practice prob
 | [Codeforces Rounds](./Codeforces%20Rounds) | 2 | Standard Codeforces Div. 2 contest problems |
 | [Graph Theory](./Graph%20Theory) | 0 | Graph Theory practice problems |
 | [Difference Array](./Difference%20Array) | 3 | Difference Array practice problems |
-| [Lab - I](./Lab%20-%20I) | 4 | Lab - I practice problems |
-| **Total** | **62** | **All Categories Combined** |
+| [Lab - I](./Lab%20-%20I) | 8 | Lab - I practice problems |
+| [Comparator based sorting](./Comparator%20based%20sorting) | 1 | Comparator based sorting practice problems |
+| **Total** | **67** | **All Categories Combined** |
 
 ---
 
@@ -164,6 +165,18 @@ A curated repository of solutions to Codeforces group contests and practice prob
 | **B. Is It Sorted?** | [`B_Is_It_Sorted.cpp`](./Lab%20-%20I/B_Is_It_Sorted.cpp) | [Codeforces Problem B](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/B) |
 | **E. Equilibrium Point** | [`E_Equilibrium_Point.cpp`](./Lab%20-%20I/E_Equilibrium_Point.cpp) | [Codeforces Problem E](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/E) |
 | **C. Count Adjacent Equal Elements** | [`C_Count_Adjacent_Equal_Elements.cpp`](./Lab%20-%20I/C_Count_Adjacent_Equal_Elements.cpp) | [Codeforces Problem C](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/C) |
+| **D. Count Local Maximas** | [`D_Count_Local_Maximas.cpp`](./Lab%20-%20I/D_Count_Local_Maximas.cpp) | [Codeforces Problem D](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/D) |
+| **F. Split an Array into Two Equal Sum Subarrays** | [`F_Split_an_Array_into_Two_Equal_Sum_Subarrays.cpp`](./Lab%20-%20I/F_Split_an_Array_into_Two_Equal_Sum_Subarrays.cpp) | [Codeforces Problem F](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/F) |
+| **H. Product of Array Except Self** | [`H_Product_of_Array_Except_Self.cpp`](./Lab%20-%20I/H_Product_of_Array_Except_Self.cpp) | [Codeforces Problem H](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/H) |
+| **G. Special Indices** | [`G_Special_Indices.cpp`](./Lab%20-%20I/G_Special_Indices.cpp) | [Codeforces Problem G](https://codeforces.com/group/DNruwPkRNA/contest/726841/problem/G) |
+
+---
+
+
+### 📁 Comparator based sorting
+| Problem | File | Codeforces Link |
+| :--- | :--- | :--- |
+| **B. Sort by length** | [`B_Sort_by_length.cpp`](./Comparator%20based%20sorting/B_Sort_by_length.cpp) | [Codeforces Problem B](https://codeforces.com/group/DNruwPkRNA/contest/727651/problem/B) |
 
 ---
 
