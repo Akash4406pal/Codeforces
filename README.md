@@ -1,9 +1,9 @@
 # Codeforces Problem Solutions
 
 <!-- BADGES:START -->
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-67-brightgreen?style=flat-square&logo=codeforces)](./README.md)
-[![Topics](https://img.shields.io/badge/Topics-16-blue?style=flat-square)](./README.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-28-orange?style=flat-square)](./README.md)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-79-brightgreen?style=flat-square&logo=codeforces)](./README.md)
+[![Topics](https://img.shields.io/badge/Topics-18-blue?style=flat-square)](./README.md)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-06-orange?style=flat-square)](./README.md)
 <!-- BADGES:END -->
 
 A curated repository of solutions to Codeforces group contests and practice problem sets, organized by algorithmic topic and data structure.
@@ -30,8 +30,10 @@ A curated repository of solutions to Codeforces group contests and practice prob
 | [Graph Theory](./Graph%20Theory) | 0 | Graph Theory practice problems |
 | [Difference Array](./Difference%20Array) | 3 | Difference Array practice problems |
 | [Lab - I](./Lab%20-%20I) | 8 | Lab - I practice problems |
-| [Comparator based sorting](./Comparator%20based%20sorting) | 1 | Comparator based sorting practice problems |
-| **Total** | **67** | **All Categories Combined** |
+| [Comparator based sorting](./Comparator%20based%20sorting) | 5 | Comparator based sorting practice problems |
+| [Frequency Array](./Frequency%20Array) | 2 | Frequency Array practice problems |
+| [Sieve and its variations](./Sieve%20and%20its%20variations) | 6 | Sieve and its variations practice problems |
+| **Total** | **79** | **All Categories Combined** |
 
 ---
 
@@ -177,6 +179,32 @@ A curated repository of solutions to Codeforces group contests and practice prob
 | Problem | File | Codeforces Link |
 | :--- | :--- | :--- |
 | **B. Sort by length** | [`B_Sort_by_length.cpp`](./Comparator%20based%20sorting/B_Sort_by_length.cpp) | [Codeforces Problem B](https://codeforces.com/group/DNruwPkRNA/contest/727651/problem/B) |
+| **C. Sort by Magnitude** | [`C_Sort_by_Magnitude.cpp`](./Comparator%20based%20sorting/C_Sort_by_Magnitude.cpp) | [Codeforces Problem C](https://codeforces.com/group/DNruwPkRNA/contest/727651/problem/C) |
+| **D. Sort by last digit** | [`D_Sort_by_last_digit.cpp`](./Comparator%20based%20sorting/D_Sort_by_last_digit.cpp) | [Codeforces Problem D](https://codeforces.com/group/DNruwPkRNA/contest/727651/problem/D) |
+| **J. Closest Points** | [`J_Closest_Points.cpp`](./Comparator%20based%20sorting/J_Closest_Points.cpp) | [Codeforces Problem J](https://codeforces.com/group/DNruwPkRNA/contest/727651/problem/J) |
+| **E. Sort Students** | [`E_Sort_Students.cpp`](./Comparator%20based%20sorting/E_Sort_Students.cpp) | [Codeforces Problem E](https://codeforces.com/group/DNruwPkRNA/contest/727651/problem/E) |
+
+---
+
+
+### 📁 Frequency Array
+| Problem | File | Codeforces Link |
+| :--- | :--- | :--- |
+| **E. Array Duplicates** | [`E_Array_Duplicates.cpp`](./Frequency%20Array/E_Array_Duplicates.cpp) | [Codeforces Problem E](https://codeforces.com/group/DNruwPkRNA/contest/728252/problem/E) |
+| **G. First Non-Repeating Character** | [`G_First_Non_Repeating_Character.cpp`](./Frequency%20Array/G_First_Non_Repeating_Character.cpp) | [Codeforces Problem G](https://codeforces.com/group/DNruwPkRNA/contest/728252/problem/G) |
+
+---
+
+
+### 📁 Sieve and its variations
+| Problem | File | Codeforces Link |
+| :--- | :--- | :--- |
+| **A. Factors of All Numbers** | [`A_Factors_of_All_Numbers.cpp`](./Sieve%20and%20its%20variations/A_Factors_of_All_Numbers.cpp) | [Codeforces Problem A](https://codeforces.com/group/DNruwPkRNA/contest/733064/problem/A) |
+| **B. Factor Count Queries** | [`B_Factor_Count_Queries.cpp`](./Sieve%20and%20its%20variations/B_Factor_Count_Queries.cpp) | [Codeforces Problem B](https://codeforces.com/group/DNruwPkRNA/contest/733064/problem/B) |
+| **C. Print Primes from 1 to N** | [`C_Print_Primes_from_1_to_N.cpp`](./Sieve%20and%20its%20variations/C_Print_Primes_from_1_to_N.cpp) | [Codeforces Problem C](https://codeforces.com/group/DNruwPkRNA/contest/733064/problem/C) |
+| **D. Prime Queries** | [`D_Prime_Queries.cpp`](./Sieve%20and%20its%20variations/D_Prime_Queries.cpp) | [Codeforces Problem D](https://codeforces.com/group/DNruwPkRNA/contest/733064/problem/D) |
+| **E. Good Number Queries** | [`E_Good_Number_Queries.cpp`](./Sieve%20and%20its%20variations/E_Good_Number_Queries.cpp) | [Codeforces Problem E](https://codeforces.com/group/DNruwPkRNA/contest/733064/problem/E) |
+| **G. Prime Factorisation** | [`G_Prime_Factorisation.cpp`](./Sieve%20and%20its%20variations/G_Prime_Factorisation.cpp) | [Codeforces Problem G](https://codeforces.com/group/DNruwPkRNA/contest/733064/problem/G) |
 
 ---
 
