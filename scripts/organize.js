@@ -17,7 +17,6 @@ const { updateReadme } = require('./update-readme');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const CPH_DIR = path.join(ROOT_DIR, '.cph');
-const README_PATH = path.join(ROOT_DIR, 'README.md');
 
 // Directories to ignore when searching for or organizing files
 const IGNORED_DIRS = new Set([
@@ -220,49 +219,6 @@ function determineTargetFolder(probData, fileName, learnedMappings, existingFold
 }
 
 /**
- * Updates the Problem Catalog section in README.md with newly organized problems.
- */
-function updateReadmeCatalog(movedProblems) {
-  if (!fs.existsSync(README_PATH) || movedProblems.length === 0) return;
-
-  let readme = fs.readFileSync(README_PATH, 'utf8');
-
-  for (const item of movedProblems) {
-    const { folder, fileName, probData } = item;
-    if (readme.includes(fileName)) continue;
-
-    const probName = (probData && probData.name) ? probData.name : fileName.replace(/\.cpp$/i, '');
-    const probUrl = (probData && probData.url) ? probData.url : '';
-    const letterMatch = probName.match(/^([A-Za-z0-9]+)\./);
-    const linkLabel = letterMatch ? `Codeforces Problem ${letterMatch[1]}` : (probName || 'Codeforces Link');
-    const encodedFolder = encodeURIComponent(folder).replace(/%2F/g, '/');
-    const linkColumn = probUrl ? `[${linkLabel}](${probUrl})` : 'Practice Problem';
-    const row = `| **${probName}** | [\`${fileName}\`](./${encodedFolder}/${fileName}) | ${linkColumn} |`;
-
-    const escapedFolder = folder.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&');
-    const sectionRegex = new RegExp(`(###[^\n]*${escapedFolder}[^\n]*\n(?:[^\n]*\n)*?\\|\\s*:---[^\n]*\n)((?:\\|[^\n]*\n)*)`, 'i');
-    const match = readme.match(sectionRegex);
-
-    if (match) {
-      const headerPart = match[1];
-      let rowsPart = match[2];
-      rowsPart += row + '\n';
-      readme = readme.replace(sectionRegex, headerPart + rowsPart);
-    } else {
-      const newSection = `\n### 📁 ${folder}\n| Problem | File | Codeforces Link |\n| :--- | :--- | :--- |\n${row}\n`;
-      const splitPoint = '## 🛠️ Competitive Programming Helper';
-      if (readme.includes(splitPoint)) {
-        readme = readme.replace(splitPoint, `${newSection}\n---\n\n${splitPoint}`);
-      } else {
-        readme += `\n${newSection}`;
-      }
-    }
-  }
-
-  fs.writeFileSync(README_PATH, readme, 'utf8');
-}
-
-/**
  * Main function to organize all root .cpp problem files.
  */
 function organizeProblems(options = {}) {
@@ -358,11 +314,7 @@ function organizeProblems(options = {}) {
   }
 
   if (!dryRun && movedProblems.length > 0) {
-    // 4. Update README.md catalog
-    updateReadmeCatalog(movedProblems);
-    console.log('📝 Updated Problem Catalog in README.md.');
-
-    // 5. Update README.md badges & counts
+    // 4. Update README.md catalog, badges & counts
     updateReadme();
     console.log(`\n🎉 Successfully organized ${movedProblems.length} problem(s)!\n`);
   }

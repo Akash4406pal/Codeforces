@@ -8,7 +8,8 @@
     "organise": "node scripts/organize.js",
     "organize:dry": "node scripts/organize.js --dry-run",
     "organise:dry": "node scripts/organize.js --dry-run",
-    "update-readme": "node scripts/update-readme.js"
+    "update-readme": "node scripts/update-readme.js",
+    "setup-git": "git config merge.readme.name \"Auto-merge README problem catalog and counts\" && git config merge.readme.driver \"node scripts/merge-readme.js %O %A %B\""
   },
   "keywords": [
     "codeforces",
