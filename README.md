@@ -1,7 +1,7 @@
 # Codeforces Problem Solutions
 
 <!-- BADGES:START -->
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-100-brightgreen?style=flat-square&logo=codeforces)](./README.md)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-108-brightgreen?style=flat-square&logo=codeforces)](./README.md)
 [![Topics](https://img.shields.io/badge/Topics-21-blue?style=flat-square)](./README.md)
 [![Last Updated](https://img.shields.io/github/last-commit/Akash4406pal/Codeforces?style=flat-square&color=orange&label=Last%20Updated)](./README.md)
 <!-- BADGES:END -->
@@ -34,8 +34,8 @@ A curated repository of solutions to Codeforces group contests and practice prob
 | [Sieve and its variations](./Sieve%20and%20its%20variations) | 10 | Sieve and its variations practice problems |
 | [Recursion](./Recursion) | 7 | Recursion practice problems |
 | [Dynamic Programming (Basics)](./Dynamic%20Programming%20(Basics)) | 8 | Dynamic Programming (Basics) practice problems |
-| [Dynamic Programming (Knapsack)](./Dynamic%20Programming%20(Knapsack)) | 2 | Dynamic Programming (Knapsack) practice problems |
-| **Total** | **100** | **All Categories Combined** |
+| [Dynamic Programming (Knapsack)](./Dynamic%20Programming%20(Knapsack)) | 10 | Dynamic Programming (Knapsack) practice problems |
+| **Total** | **108** | **All Categories Combined** |
 
 ---
 
@@ -224,6 +224,14 @@ A curated repository of solutions to Codeforces group contests and practice prob
 | :--- | :--- | :--- |
 | **A. 0/1 Knapsack** | [`A_0_1_Knapsack.cpp`](./Dynamic%20Programming%20(Knapsack)/A_0_1_Knapsack.cpp) | [Codeforces Problem A](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/A) |
 | **B. Check Subset Sum** | [`B_Check_Subset_Sum.cpp`](./Dynamic%20Programming%20(Knapsack)/B_Check_Subset_Sum.cpp) | [Codeforces Problem B](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/B) |
+| **C. Partition Into Equal Sum** | [`C_Partition_Into_Equal_Sum.cpp`](./Dynamic%20Programming%20(Knapsack)/C_Partition_Into_Equal_Sum.cpp) | [Codeforces Problem C](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/C) |
+| **D. Count Subset Sum** | [`D_Count_Subset_Sum.cpp`](./Dynamic%20Programming%20(Knapsack)/D_Count_Subset_Sum.cpp) | [Codeforces Problem D](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/D) |
+| **E. Count Subsets with Given Difference** | [`E_Count_Subsets_with_Given_Difference.cpp`](./Dynamic%20Programming%20(Knapsack)/E_Count_Subsets_with_Given_Difference.cpp) | [Codeforces Problem E](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/E) |
+| **F. Minimum Sum Partition** | [`F_Minimum_Sum_Partition.cpp`](./Dynamic%20Programming%20(Knapsack)/F_Minimum_Sum_Partition.cpp) | [Codeforces Problem F](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/F) |
+| **G. Target Sum** | [`G_Target_Sum.cpp`](./Dynamic%20Programming%20(Knapsack)/G_Target_Sum.cpp) | [Codeforces Problem G](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/G) |
+| **H. Unbounded Knapsack** | [`H_Unbounded_Knapsack.cpp`](./Dynamic%20Programming%20(Knapsack)/H_Unbounded_Knapsack.cpp) | [Codeforces Problem H](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/H) |
+| **I. Coin Combinations** | [`I_Coin_Combinations.cpp`](./Dynamic%20Programming%20(Knapsack)/I_Coin_Combinations.cpp) | [Codeforces Problem I](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/I) |
+| **J. Coin Change** | [`J_Coin_Change.cpp`](./Dynamic%20Programming%20(Knapsack)/J_Coin_Change.cpp) | [Codeforces Problem J](https://codeforces.com/group/DNruwPkRNA/contest/736079/problem/J) |
 
 ---
 
